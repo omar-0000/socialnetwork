@@ -1,0 +1,16 @@
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\SocialNetwork.exe
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\SocialNetwork.deps.json
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\SocialNetwork.runtimeconfig.json
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\SocialNetwork.dll
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\SocialNetwork.pdb
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.AssemblyInfoInputs.cache
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.AssemblyInfo.cs
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.csproj.CoreCompileInputs.cache
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.dll
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\refint\SocialNetwork.dll
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.pdb
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\SocialNetwork.genruntimeconfig.cache
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\obj\Debug\net8.0\ref\SocialNetwork.dll
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\unweighted_network.csv
+C:\Users\omaro\source\repos\SocialNetwork\SocialNetwork\bin\Debug\net8.0\weighted_network.csv

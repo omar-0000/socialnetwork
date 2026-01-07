@@ -8,10 +8,8 @@ class Program
     {
         Console.WriteLine("--- Social Network Influencer Analysis ---\n");
 
-        //process unweighted network
         ProcessNetwork("unweighted_network.csv", isWeighted: false);
 
-        //process weighted network
         ProcessNetwork("weighted_network.csv", isWeighted: true);
 
         Console.WriteLine("\nAnalysis Complete. Press any key to exit.");
@@ -31,7 +29,6 @@ class Program
 
         if (lines.Length == 0) return;
 
-        //check if line starts with "node" to skip header
         int startLine = lines[0].ToLower().Contains("node") ? 1 : 0;
 
         for (int i = startLine; i < lines.Length; i++)
